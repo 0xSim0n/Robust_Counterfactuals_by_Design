@@ -1,0 +1,9 @@
+stream,drift,changed_in_start_set,changed_after_t0
+SEA,gradual,0.11296,0.20836
+SEA,abrupt,0.0,0.2191
+SEA,none,0.0,0.0
+SEA,original,0.08498,0.16101
+Hyperplane,gradual,0.083145,0.132735
+Hyperplane,abrupt,0.0,0.16978
+Hyperplane,none,0.0,0.0
+Hyperplane,original,0.04898,0.111475

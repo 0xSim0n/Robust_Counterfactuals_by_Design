@@ -1,0 +1,26 @@
+| stream     | drift    | model   |    n |   rho_p0 |   rho_l1 |   rho_drift_share |
+|:-----------|:---------|:--------|-----:|---------:|---------:|------------------:|
+| SEA        | gradual  | lr      | 1495 |    0.756 |    0.417 |             0.224 |
+| SEA        | gradual  | hat     | 1499 |    0.466 |    0.139 |             0.165 |
+| SEA        | gradual  | arf     | 1500 |    0.438 |    0.058 |             0.106 |
+| SEA        | abrupt   | lr      | 1498 |    0.773 |    0.542 |             0.2   |
+| SEA        | abrupt   | hat     | 1500 |    0.355 |    0.213 |             0.157 |
+| SEA        | abrupt   | arf     | 1500 |    0.546 |    0.188 |             0.093 |
+| SEA        | none     | lr      | 1498 |    0.778 |    0.492 |             0.193 |
+| SEA        | none     | hat     | 1500 |    0.409 |    0.177 |             0.153 |
+| SEA        | none     | arf     | 1500 |    0.663 |    0.16  |             0.087 |
+| SEA        | original | lr      | 1499 |    0.896 |    0.567 |             0.244 |
+| SEA        | original | hat     | 1498 |    0.676 |    0.213 |             0.119 |
+| SEA        | original | arf     | 1500 |    0.685 |    0.278 |             0.174 |
+| Hyperplane | gradual  | lr      | 1500 |    0.582 |    0.291 |             0.073 |
+| Hyperplane | gradual  | hat     | 1500 |    0.493 |    0.128 |             0.118 |
+| Hyperplane | gradual  | arf     | 1410 |    0.724 |    0.44  |             0.124 |
+| Hyperplane | abrupt   | lr      | 1500 |    0.64  |    0.288 |             0.088 |
+| Hyperplane | abrupt   | hat     | 1500 |    0.504 |    0.098 |             0.103 |
+| Hyperplane | abrupt   | arf     | 1470 |    0.749 |    0.451 |             0.063 |
+| Hyperplane | none     | lr      | 1500 |    0.61  |    0.229 |             0.043 |
+| Hyperplane | none     | hat     | 1500 |    0.534 |    0.093 |             0.099 |
+| Hyperplane | none     | arf     | 1470 |    0.755 |    0.466 |             0.041 |
+| Hyperplane | original | lr      | 1500 |    0.644 |    0.309 |            -0.005 |
+| Hyperplane | original | hat     | 1499 |    0.49  |    0.161 |             0.063 |
+| Hyperplane | original | arf     | 1500 |    0.757 |    0.425 |             0.063 |

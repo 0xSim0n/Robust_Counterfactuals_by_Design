@@ -1,0 +1,10 @@
+# Zainstaluj:  pip install -r requirements.txt
+# albo edytowalnie z metadanymi:  pip install -e ".[dev]"
+river>=0.27
+dice-ml>=0.12
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+tabulate>=0.9
+pytest>=7.0
